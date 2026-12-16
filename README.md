@@ -1,58 +1,43 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Krystian Soński · CTO & Co-founder at jettz" width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Krystian Soński. CTO and co-founder at jettz." width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://jettz.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Building+jettz+%E2%80%94+one+place+to+run+a+company;AI+agents+that+work+alongside+people;From+idea+to+production%2C+end+to+end;TypeScript+%C2%B7+Python+%C2%B7+Rust+%C2%B7+Swift" alt="Typing intro"></a>
-</p>
+<br>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/krystiansonski/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://jettz.app"><img src="https://img.shields.io/badge/jettz.app-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" alt="jettz"></a>
-  <a href="https://soskip.pl"><img src="https://img.shields.io/badge/soskip.pl-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="soskip.pl"></a>
-  <img src="https://komarev.com/ghpvc/?username=ksonski&style=for-the-badge&color=22d3ee&label=PROFILE+VIEWS" alt="Profile views">
-</p>
+I'm the CTO and co-founder of [**jettz**](https://jettz.app), one place to run a company: tasks, team chat, HR, a website chat widget and AI agents that work alongside people. I build products end to end, from the first commit to production. Most of it is TypeScript, with Python, Rust and Swift where they fit.
 
----
+**Now**
 
-```ts
-const krystian = {
-  role: "CTO & Co-founder @ jettz",
-  location: "Kraków, Poland 🇵🇱",
-  building: ["jettz: tasks, chat, HR & AI agents in one app", "AI automation for real businesses"],
-  focus: ["AI agents", "Full-stack products", "E-commerce analytics"],
-  shipping: "web + mobile, from first commit to production",
-  fuel: "coffee ☕",
-};
-```
+- Building jettz on web and mobile
+- AI agents for back-office work: reporting, analytics, support
+- Sales and warehouse analytics for e-commerce
 
-### 🚀 What I'm working on
+**Stack**
 
-| | |
-|---|---|
-| 🧩 **[jettz](https://jettz.app)** | A platform to run a company: tasks, team chat, HR, a website chat widget and AI agents working next to people. |
-| 🤖 **AI agents** | Agents that take routine work off small teams: reporting, analytics, support, back-office. |
-| 📊 **E-commerce** | Sales & warehouse dashboards, conversion analytics, automation for online stores. |
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript)
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs)
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python)
+![Rust](https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-0d1117?style=flat-square&logo=swift)
+![PHP](https://img.shields.io/badge/PHP-0d1117?style=flat-square&logo=php)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker)
 
-### 🛠️ Tech I use
+<br>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,rust,swift,php,postgres,docker,tailwind,wordpress,git,vscode&perline=15&theme=dark" alt="Tech stack">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <img src="./assets/stats-light.svg" alt="9.9k contributions, 8.9k commits, 53-day longest streak. Mostly TypeScript." width="100%">
+</picture>
 
-### 📈 Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ksonski/ksonski/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/ksonski/ksonski/output/snake.svg" alt="Contribution graph" width="100%">
+</picture>
 
-<p align="center">
-  <img src="./assets/stats.svg" alt="GitHub stats" width="100%">
-</p>
+<br>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ksonski&theme=tokyonight&hide_border=true&background=0B1020&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA" alt="GitHub streak" width="49%">
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ksonski/ksonski/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/ksonski/ksonski/output/snake.svg" alt="Contribution snake">
-  </picture>
-</p>
+[LinkedIn](https://www.linkedin.com/in/krystiansonski/) · [jettz.app](https://jettz.app) · [soskip.pl](https://soskip.pl)
